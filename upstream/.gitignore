@@ -1,0 +1,39 @@
+# Build outputs
+build/
+*.o
+*.a
+*.dylib
+*.so
+*.dll
+*.dSYM/
+rc8650say
+rc8650say.exe
+tools/phonlab
+rcdict/rcdict_test
+rcdict/rcdict_chiptest
+
+# The NVDA add-on package, and the DLLs `make windows` produces and the
+# packaging step copies in beside the driver.
+nvda/*.nvda-addon
+nvda/synthDrivers/rc8650/*.dll
+
+# The RC8650 firmware image is RC Systems' copyrighted code and must never be
+# committed. It is supplied at runtime -- see the licensing section of README.md.
+*.srec
+*.srec.gz
+
+# Rendered audio: test output, not source.
+*.wav
+*.u8
+
+# macOS
+.DS_Store
+rcdict/build/
+
+# The macOS app: the universal library build-lib.sh makes, and the Xcode
+# project xcodegen generates from project.yml.
+macos/lib/
+macos/RC8650.xcodeproj/
+
+# Release assets
+dist/
